@@ -1,0 +1,71 @@
+* {
+    padding: 0;
+    margin: 0;
+    font-family:cursive;
+}
+
+body {
+    background-color: hsl(300, 22%, 83%);
+}
+
+.Menu {
+    background-color: #8a6181;
+    height: 100px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.logo {
+    font-size: 35px;
+    font-style: italic;
+    color: rgba(240, 248, 255, 0.787);
+}
+
+.wrapper_discription {
+    display:flex;
+    justify-content: center;
+    align-items:center;
+    width: 100%;
+    margin-top: 13px ;
+}
+
+.discription {
+    width: 60%;
+    font-size: 20px;
+    text-align: center;
+}
+
+.tapal {
+    background-color: #7f5888;
+    display: inline-block;
+    padding: 45px 50px;
+    font-size: 35px;
+    color: aliceblue;
+    margin: 11px;
+    box-shadow: 0px 0px 10px rgba(0,0, 0, 0.7);
+    border-radius: 5px;
+}
+.raptapak {
+    display: flex;
+    justify-content: center;
+    margin-top: 120px;
+}
+
+.naebka {
+    background-color: hsl(286, 14%, 43%);
+    display: inline-block;
+    padding: 20px 30px;
+    font-size: 33px;
+    color: aliceblue;
+    margin: 10px;
+    border-radius: 50px;
+     box-shadow: 0px 0px 10px rgba(0,0, 0, 0.7);
+
+}
+.rapnaebka {
+    display: flex;
+    justify-content: center;
+    margin-top: 100px ;
+}
